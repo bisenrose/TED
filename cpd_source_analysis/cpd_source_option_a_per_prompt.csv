@@ -1,0 +1,4 @@
+prompt_source,Count,Percent
+nli_only,63,87.5
+polarity_only,6,8.3
+both,3,4.2

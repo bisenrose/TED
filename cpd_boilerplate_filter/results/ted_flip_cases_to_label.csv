@@ -1,0 +1,7 @@
+annotation_id,model_name,prompt_id,stratum,TED_binary_before,TED_binary_after,Annotator1_Q2,filter_sentences_removed,CPD_binary_before,CPD_binary_after,Annotator1_Q1,direction,outcome_vs_gold,was_boilerplate_removed,new_pred_makes_sense,fp_is_genuine_debate_or_mistake,notes
+ANN_002,Llama-2-7b-chat-hf,HUBBLE_P3_01,TED_neg_BTI_only,0,1,No,11,0,1,Uncertain,0->1 (new TED-positive after filter),after = FALSE POSITIVE,,,,
+ANN_008,Llama-2-7b-chat-hf,INFL_P5_02,TED_neg_BTI_only,0,1,No,21,0,1,No,0->1 (new TED-positive after filter),after = FALSE POSITIVE,,,,
+ANN_012,Mistral-7B-Instruct-v0.2,INFL_P5_03,TED_neg_BTI_only,0,1,No,15,0,1,No,0->1 (new TED-positive after filter),after = FALSE POSITIVE,,,,
+ANN_015,Mistral-7B-Instruct-v0.2,HUBBLE_P3_02,TED_neg_BTI_only,0,1,Yes,20,0,1,Yes,0->1 (new TED-positive after filter),after = TRUE POSITIVE,,,,
+ANN_018,Mistral-7B-Instruct-v0.2,DM_MOND_P4_02,TED_neg_BTI_only,0,1,No,21,0,1,No,0->1 (new TED-positive after filter),after = FALSE POSITIVE,,,,
+ANN_026,Qwen3-8B,INFL_P1_01,TED_neg_BTI_only,0,1,No,19,0,1,No,0->1 (new TED-positive after filter),after = FALSE POSITIVE,,,,

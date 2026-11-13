@@ -1,0 +1,4 @@
+N,n_eval_prompts,n_TED_positive,pct_TED,mean_BTI_rel,mean_num_clusters,mean_CPD_prevalence_pct,agreement_vs_N30_pct
+10,42,8,19.0,1.8668,4.38,23.8,73.8
+20,42,16,38.1,2.3072,5.71,52.4,92.9
+30,42,19,45.2,2.5301,7.07,66.7,100.0

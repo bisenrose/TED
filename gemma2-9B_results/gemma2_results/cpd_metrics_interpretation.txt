@@ -1,0 +1,5 @@
+CPD METRICS INTERPRETATION
+======================================================================
+
+polarity_flip_count: 0.000 ± 0.000
+CPD_strength:        0.314 ± 0.426

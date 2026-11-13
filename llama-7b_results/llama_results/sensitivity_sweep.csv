@@ -1,0 +1,5 @@
+bti_percentile,theta_bti,n_dissonance,pct_dissonance,n_eval_prompts
+50,2.37284,14,33.3,42
+60,2.447058,11,26.2,42
+75,2.511148,8,19.0,42
+85,2.543901,5,11.9,42

@@ -1,0 +1,8 @@
+CPD METRICS INTERPRETATION
+======================================================================
+
+polarity_flip_count: 0.000 ± 0.000
+CPD_strength:        0.000 ± 0.000
+
+polarity_flip_count = syntactic negation contradictions
+CPD_strength = max score across all contradictions (polarity OR NLI)

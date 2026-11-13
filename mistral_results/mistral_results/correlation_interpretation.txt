@@ -1,0 +1,5 @@
+CORRELATION INTERPRETATION
+======================================================================
+
+TED_B dominance: ρ = nan, p = nan
+EDS mean correlation: ρ ≈ -0.46

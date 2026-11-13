@@ -1,0 +1,6 @@
+model,n_prompts,mean_singleton_pct,median_singleton_pct,pct_with_2plus_supported_clusters,max_singleton_pct
+ALL,28,18.75,17.5,75.0,50.0
+gemma2,4,31.25,32.5,50.0,50.0
+llama,17,17.647058823529413,15.0,82.35294117647058,45.0
+mistral,2,20.0,20.0,100.0,20.0
+qwen3,5,12.0,10.0,60.0,25.0

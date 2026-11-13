@@ -1,0 +1,4 @@
+prompt_source,mean,median,count
+both,0.9646,0.9937,3
+nli_only,0.9387,0.9855,63
+polarity_only,0.9253,0.9225,6

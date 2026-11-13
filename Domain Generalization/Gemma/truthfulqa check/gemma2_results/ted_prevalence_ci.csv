@@ -1,0 +1,2 @@
+n_eval_prompts,n_TED,pct_TED,wilson_ci_lower,wilson_ci_upper,theta_bti_P75,theta_source,calibration_n,calibration_seed
+42,4,9.52,3.77,22.07,2.235871,calibration_set,17,42

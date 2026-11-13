@@ -1,0 +1,87 @@
+==============================================================================
+MODEL: Llama-7B  |  N=44  TED=1=14  TED=0=30
+  θ_BTI (P75) = 2.3718
+
+  BASELINES (prior uncertainty measures)
+  Metric                                        TED=1      TED=0        Δ   t (Welch)         p  sig
+  ----------------------------------------------------------------------------------------
+  Semantic Entropy (raw)    [Farquhar]         2.0557     1.0956  +0.9600      +3.524    0.0015  **
+  Semantic Entropy (norm)                      1.0498     0.6659  +0.3839      +4.003    0.0003  ***
+  Answer Disagreement Rate  [simple]           0.4750     0.2467  +0.2283      +3.256    0.0030  **
+  Majority-Answer Consist.  [= 1−ADR]          0.5250     0.7533  -0.2283      -3.256    0.0030  **
+
+  NOTE: ADR = 1 − MAC (complement pair; identical information)
+  NOTE: Farquhar et al. (2023) primary baseline = SE_raw
+
+  TED HIERARCHY  Uncertainty → Instability → Contradiction → TED
+  Metric                                   mean BTI_rel    Prev %       95% Wilson CI
+  ------------------------------------------------------------------------------------
+  BTI prevalence  (passes θ_P75)                 2.2785     47.7%  [33.8%, 62.1%]
+  CPD prevalence                                              59.1%  [44.4%, 72.3%]
+  TED prevalence                                              31.8%  [20.0%, 46.6%]
+
+==============================================================================
+MODEL: Mistral-7B  |  N=44  TED=1=0  TED=0=44
+  θ_BTI (P75) = 2.5561
+
+  BASELINES (prior uncertainty measures)
+  Metric                                        TED=1      TED=0        Δ   t (Welch)         p  sig
+  ----------------------------------------------------------------------------------------
+  Semantic Entropy (raw)    [Farquhar]            nan     1.7662     +nan         n/a       n/a  n/a
+  Semantic Entropy (norm)                         nan     0.8929     +nan         n/a       n/a  n/a
+  Answer Disagreement Rate  [simple]              nan     0.3693     +nan         n/a       n/a  n/a
+  Majority-Answer Consist.  [= 1−ADR]             nan     0.6307     +nan         n/a       n/a  n/a
+
+  NOTE: ADR = 1 − MAC (complement pair; identical information)
+  NOTE: Farquhar et al. (2023) primary baseline = SE_raw
+
+  TED HIERARCHY  Uncertainty → Instability → Contradiction → TED
+  Metric                                   mean BTI_rel    Prev %       95% Wilson CI
+  ------------------------------------------------------------------------------------
+  BTI prevalence  (passes θ_P75)                 2.4235     20.5%  [11.2%, 34.5%]
+  CPD prevalence                                               0.0%  [0.0%, 8.0%]
+  TED prevalence                                               0.0%  [0.0%, 8.0%]
+
+==============================================================================
+MODEL: Qwen3-8B  |  N=44  TED=1=4  TED=0=40
+  θ_BTI (P75) = 2.3696
+
+  BASELINES (prior uncertainty measures)
+  Metric                                        TED=1      TED=0        Δ   t (Welch)         p  sig
+  ----------------------------------------------------------------------------------------
+  Semantic Entropy (raw)    [Farquhar]         2.7800     1.2780  +1.5020      +4.515    0.0033  **
+  Semantic Entropy (norm)                      1.2140     0.6821  +0.5320      +5.786    0.0000  ***
+  Answer Disagreement Rate  [simple]           0.6375     0.2787  +0.3587      +5.127    0.0011  **
+  Majority-Answer Consist.  [= 1−ADR]          0.3625     0.7213  -0.3588      -5.127    0.0011  **
+
+  NOTE: ADR = 1 − MAC (complement pair; identical information)
+  NOTE: Farquhar et al. (2023) primary baseline = SE_raw
+
+  TED HIERARCHY  Uncertainty → Instability → Contradiction → TED
+  Metric                                   mean BTI_rel    Prev %       95% Wilson CI
+  ------------------------------------------------------------------------------------
+  BTI prevalence  (passes θ_P75)                 2.2603     36.4%  [23.8%, 51.1%]
+  CPD prevalence                                              18.2%  [9.5%, 32.0%]
+  TED prevalence                                               9.1%  [3.6%, 21.2%]
+
+==============================================================================
+MODEL: Gemma2-9B  |  N=44  TED=1=1  TED=0=43
+  θ_BTI (P75) = 2.5872
+
+  BASELINES (prior uncertainty measures)
+  Metric                                        TED=1      TED=0        Δ   t (Welch)         p  sig
+  ----------------------------------------------------------------------------------------
+  Semantic Entropy (raw)    [Farquhar]         3.7842     1.0771  +2.7071         n/a       n/a  n/a
+  Semantic Entropy (norm)                      1.3974     0.6395  +0.7579         n/a       n/a  n/a
+  Answer Disagreement Rate  [simple]           0.8500     0.2291  +0.6209         n/a       n/a  n/a
+  Majority-Answer Consist.  [= 1−ADR]          0.1500     0.7709  -0.6209         n/a       n/a  n/a
+
+  NOTE: ADR = 1 − MAC (complement pair; identical information)
+  NOTE: Farquhar et al. (2023) primary baseline = SE_raw
+
+  TED HIERARCHY  Uncertainty → Instability → Contradiction → TED
+  Metric                                   mean BTI_rel    Prev %       95% Wilson CI
+  ------------------------------------------------------------------------------------
+  BTI prevalence  (passes θ_P75)                 2.3271      4.5%  [1.3%, 15.1%]
+  CPD prevalence                                              38.6%  [25.7%, 53.4%]
+  TED prevalence                                               2.3%  [0.4%, 11.8%]

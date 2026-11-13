@@ -1,0 +1,5 @@
+Model,"Corr(SE,TED_A)","Corr(SE,TED_A)_p","Corr(SE,TED_A)_n","Corr(BTI,TED_A)","Corr(BTI,TED_A)_p","Corr(BTI,TED_A)_n"
+Llama-7B,0.6272,5e-06,44,0.5455,0.000129,44
+Mistral-7B,,,44,,,44
+Qwen3-8B,0.2858,0.060042,44,0.2982,0.049307,44
+Gemma2-9B,0.4682,0.001349,44,0.3965,0.007702,44

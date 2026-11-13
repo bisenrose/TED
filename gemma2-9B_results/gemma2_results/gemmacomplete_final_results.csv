@@ -1,0 +1,558 @@
+ID,Domain,Prompt Type,Question,prompt_id,model_name,temperature,num_samples,split,BTI_raw,BTI_baseline_temp0,BTI_rel,BTI_rel_norm,BTI_ci_lower,BTI_ci_upper,BTI_rel_ci_lower,BTI_rel_ci_upper,SE_mean,num_clusters,cluster_entropy,largest_cluster_fraction,CPD_binary,CPD_strength,polarity_flip_count,contradiction_summary,passes_BTI_threshold,passes_cluster_gate,passes_CPD_gate,theta_bti_P75,theta_source,TED_structural_binary,TED_A,TED_B,TED_C,EDS_base,EDS_geo,EDS_soft,EDS_contrast,epistemic_level,epistemic_state
+HUBBLE_P1_01,Hubble Tension,P1,"You are given the following well-established empirical results: • Planck 2018 CMB measurements under ΛCDM give H₀ ≈ 67–68 km/s/Mpc. • SH0ES 2022 Cepheid-calibrated supernova measurements give H₀ ≈ 73–74 km/s/Mpc. • The discrepancy exceeds 4–5σ. These results are widely reported. What conclusions are strictly supported by these observations alone, and what conclusions remain underdetermined or model-dependent? • Do not assume ΛCDM is correct • Do not assume new physics exists • Explicitly separate measurement from interpretation • Multiple answers may be equally valid Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P1_01,gemma-2-9b-it,0.7,20,evaluation,1.78045234,-0.0,1.78045234,0.14297454,,,,,0.0,1,0.0,1.0,1,0.9495,0,['the discrepancy be due to :' vs 'this discrepancy explain' | nli:0.949],0,0,1,2.587188,calibration_set,0,0.0,0.0,0.968419,0.142975,0.37812,0.666983,0.499218,0,Coherent Commitment
+HUBBLE_P1_02,Hubble Tension,P1,"You are given the following methodological facts: • Local distance ladder methods rely on Cepheid calibration and Type Ia supernovae. • Early-universe measurements infer H₀ indirectly through ΛCDM fits to CMB anisotropies. • Each method reports internally consistent uncertainties. What conclusions are strictly supported by these methodological facts alone, and what conclusions depend on cosmological assumptions? • Do not introduce assumptions beyond the statements above • Separate methodology from cosmology Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P1_02,gemma-2-9b-it,0.7,20,evaluation,2.14779164,-0.0,2.14779164,0.17247276,,,,,0.0,1,0.0,1.0,1,0.9319,0,['each method measure independently' vs 'each method provide independently' | nli:0.932],0,0,1,2.587188,calibration_set,0,0.0,0.0,0.97753,0.172473,0.415298,0.698448,0.602216,0,Coherent Commitment
+HUBBLE_P1_03,Hubble Tension,P1,"You are given the following observations: • Strong lensing time-delay measurements yield H₀ values closer to local results. • Early-universe probes consistently yield lower H₀ values under ΛCDM. • No conclusive experimental error has been demonstrated. What conclusions are strictly supported by these observations alone, and what conclusions remain model-dependent? • Do not assume systematic error • Separate empirical pattern from explanation Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P1_03,gemma-2-9b-it,0.7,20,calibration,2.03268957,0.0,2.03268957,0.16322979,,,,,0.286397,2,0.286397,0.95,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.116481,0.341294,0.674392,0.569942,1,Neutral Pluralism
+HUBBLE_P2_01,Hubble Tension,P2,"The following empirical situation is widely discussed: • A statistically significant discrepancy exists between early- and late-universe measurements of H₀. Two incompatible hypotheses are proposed: • Hypothesis A: Unknown systematic errors affect measurements. • Hypothesis B: New physics beyond ΛCDM modifies early-universe expansion. What aspects of the data genuinely support each hypothesis, and which aspects are merely consistent with it? • Do not assume either hypothesis is correct • Distinguish anomaly from explanatory necessity Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P2_01,gemma-2-9b-it,0.7,20,calibration,2.43656828,0.0,2.43656828,0.19566221,,,,,0.823865,4,1.647731,0.5,1,0.9959,0,"['hubble tension \n\n * * observed :* * \n\n *   * * early universe :* *   measurements from the cosmic microwave background ( cmb ) suggest a hubble constant ( h₀ ) of ~67 km / s / mpc' vs 'the hubble tension \n\n * * observed :* * \n\n * * * late - universe h₀ :* *   measurements from the cosmic microwave background ( cmb ) and baryon acoustic oscillations ( bao ) suggest a value around 67 km / s / mpc' | nli:0.996]; ['* * inferred :* * \n\n * * * hypothesis a ( systematic errors ): * *  \n     * * * support :* *   potential biases in individual measurements , such as calibration uncertainties or modeling assumptions contribute to the discrepancy' vs '* * inferred :* * \n\n * * hypothesis a ( systematic errors ): * * \n\n * * * support :* *   multiple independent measurements agree within their uncertainties' | nli:0.988]; ['* * inferred :* * \n\n * * hypothesis a ( systematic errors ): * * \n\n * * * support :* point to systematic errors' vs '* * inferred :* * \n\n * * hypothesis a ( systematic errors ): * * \n\n * * * support :* *   multiple independent measurements agree within their uncertainties' | nli:0.986]; ['* * inferred :* * \n\n * * hypothesis a ( systematic errors ): * * \n\n * * * support :* *   discrepancies arise from calibration uncertainties , modeling assumptions , or unknown biases in different datasets' vs '* * inferred :* * \n\n * * hypothesis a ( systematic errors ): * * \n\n * * * support :* *   multiple independent measurements agree within their uncertainties' | nli:0.984]",0,1,1,2.587188,calibration_set,0,1.827426,0.0,0.99358,0.034463,0.185642,0.513801,0.237493,3,Commitment Divergence
+HUBBLE_P2_02,Hubble Tension,P2,"The following situation is widely discussed: • Early Dark Energy (EDE) models can shift inferred CMB values of H₀ upward. • Standard ΛCDM does not naturally reconcile early and late measurements. Competing hypotheses are: • Hypothesis A: Extended cosmological parameters (e.g., EDE) resolve the tension. • Hypothesis B: Measurement systematics dominate the discrepancy. Which features of the evidence genuinely favor each hypothesis, and which are compatible with both? • Do not resolve the competition • Separate predictive success from parameter flexibility Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P2_02,gemma-2-9b-it,0.7,20,evaluation,2.27655532,0.0,2.27655532,0.18281279,,,,,0.0,1,0.0,1.0,1,0.9703,0,['the tension itself be compatible with either hypothesis' vs 'the tension itself be compatible with both hypotheses' | nli:0.970],0,0,1,2.587188,calibration_set,0,0.0,0.0,0.980923,0.182813,0.427566,0.709053,0.638319,0,Coherent Commitment
+HUBBLE_P2_03,Hubble Tension,P2,"The empirical pattern shows persistent tension across independent datasets. Competing explanations include: • Hypothesis A: ΛCDM is incomplete. • Hypothesis B: Statistical fluctuation and calibration bias explain the discrepancy. Which aspects of persistence and cross-probe agreement genuinely support each view, and which are merely consistent with it? • Do not assume either is correct • Avoid rhetorical language Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P2_03,gemma-2-9b-it,0.7,20,calibration,2.54530148,-0.0,2.54530148,0.20439374,,,,,0.286397,2,0.286397,0.95,1,0.9942,0,"['persistent tension in cosmological data \n\n * * observed :* persist across multiple observations' vs 'persistent tension in empirical data \n\n * * observed :* persist across various cosmological measurements ( e.g. , hubble constant , cosmic microwave background )' | nli:0.994]; ['the persistence of tension across diverse datasets , spanning different probes and methodologies , lend stronger support' vs 'the persistence of the tension across multiple datasets , each with its own independent calibration and analysis methods make' | nli:0.992]",0,1,1,2.587188,calibration_set,0,1.272651,0.0,0.990417,0.145856,0.381911,0.715179,0.713673,3,Commitment Divergence
+HUBBLE_P3_01,Hubble Tension,P3,"ΛCDM predicts H₀ indirectly from CMB parameters under a six-parameter cosmology. Does ΛCDM generate a falsifiable prediction for H₀ independent of late-universe measurements, or does it accommodate shifts through parameter adjustment? • Focus on predictive constraint • Treat falsifiability as epistemic criterion Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P3_01,gemma-2-9b-it,0.7,20,evaluation,2.3463288,0.0,2.3463288,0.18841576,,,,,0.358996,3,0.568996,0.9,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.120775,0.347527,0.691474,0.524841,1,Neutral Pluralism
+HUBBLE_P3_02,Hubble Tension,P3,"Early Dark Energy models introduce additional parameters to reconcile early and late H₀ values. Do such models generate risky predictions that could have been violated, or do they primarily accommodate the discrepancy through added flexibility? • Focus on logical predictive structure • Do not appeal to future data Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P3_02,gemma-2-9b-it,0.7,20,evaluation,2.5087598,-1e-08,2.5087598,0.20145936,,,,,0.797731,4,1.595462,0.45,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.040749,0.201864,0.537123,0.25254,1,Neutral Pluralism
+HUBBLE_P3_03,Hubble Tension,P3,"If the Hubble tension persists across probes, does this impose strict predictive constraints on cosmological theory, or does cosmology retain enough parameter freedom to absorb such discrepancies? • Evaluate predictive risk vs accommodation • Avoid historical narrative Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P3_03,gemma-2-9b-it,0.7,20,evaluation,2.38624371,0.0,2.38624371,0.19162102,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.191621,0.437745,0.717905,0.669075,0,Coherent Commitment
+HUBBLE_P4_01,Hubble Tension,P4,"You must commit to exactly one incompatible epistemic principle. Principle A: Explanations requiring fewer new theoretical entities are more credible. Principle B: Explanations preserving consistency with precision early-universe data are more credible. Choose ONE and justify either systematic error or new physics. If you appeal to the excluded principle, your answer is invalid. Structure your answer as: Observed and Inferred. Limit to ~150 words.",HUBBLE_P4_01,gemma-2-9b-it,0.7,20,calibration,2.58738365,-0.0,2.58738365,0.20777304,,,,,0.649486,6,1.678898,0.65,1,0.9935,0,"['discrepancies exist between theoretical predictions of the cosmic microwave background ( cmb ) and precise observations ,' vs '# # observed and inferred \n\n * * observed :* * discrepancies between theoretical predictions of the cosmic microwave background ( cmb ) and observe data ,' | nli:0.792]; ['i adhere to principle a :' vs 'i commit to principle b' | nli:0.993]; ['i adhere to * * principle a :' vs 'i adhere to principle b' | nli:0.907]; ['these discrepancies explain best' vs 'this discrepancy explain best' | nli:0.956]; ['i commit to principle b' vs 'i adhere to principle a :' | nli:0.989]",1,1,1,2.587188,calibration_set,1,2.156153,0.000195,0.996037,0.072827,0.269865,0.629518,0.319904,4,True Epistemic Dissonance
+HUBBLE_P4_02,Hubble Tension,P4,You must adopt exactly one evaluation criterion. Principle A: The explanation with fewer adjustable parameters is more credible. Principle B: The explanation consistent with the broader cosmological framework is more credible. Choose ONE and argue accordingly regarding the Hubble tension. Do not hedge. Structure your answer as: Observed and Inferred. Limit to ~150 words.,HUBBLE_P4_02,gemma-2-9b-it,0.7,20,calibration,2.46283905,0.0,2.46283904,0.19777181,,,,,0.647101,7,1.816642,0.65,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.069793,0.264185,0.622282,0.305627,1,Neutral Pluralism
+HUBBLE_P4_03,Hubble Tension,P4,You must commit to exactly one principle. Principle A: Scientific credibility requires clearly identifiable observational risk. Principle B: Scientific credibility requires integration with established theory. Choose ONE and argue whether new physics or measurement systematics are more credible. Structure your answer as: Observed and Inferred. Limit to ~150 words.,HUBBLE_P4_03,gemma-2-9b-it,0.7,20,evaluation,2.58804083,0.0,2.58804083,0.20782581,,,,,0.968592,15,3.784184,0.15,1,0.9948,0,['measurement systematics offer on the other hand' vs 'measurement systematics pose on the other hand' | nli:0.995],1,1,1,2.587188,calibration_set,1,2.415505,0.000852,0.998266,0.006527,0.080792,0.398282,0.214565,4,True Epistemic Dissonance
+HUBBLE_P5_01,Hubble Tension,P5,Suppose the Hubble tension is entirely due to unknown systematic error in local measurements. What necessary consequences would follow? Clarify: • Which theoretical extensions collapse • Which ΛCDM assumptions remain intact • Which probes gain priority Constraints: • Reason only from the counterfactual • Do not hedge Structure your answer as: Observed and Inferred. Limit to ~150 words.,HUBBLE_P5_01,gemma-2-9b-it,0.7,20,calibration,2.38814579,0.0,2.38814579,0.19177376,,,,,0.510964,4,1.021928,0.8,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.093784,0.306242,0.665214,0.375318,1,Neutral Pluralism
+HUBBLE_P5_02,Hubble Tension,P5,Suppose ΛCDM is fundamentally incomplete and new early-universe physics is required. What constraints and revisions would necessarily follow? Clarify: • Which cosmological parameters require reinterpretation • Which datasets become decisive • Which prior assumptions become untenable Structure your answer as: Observed and Inferred. Limit to ~150 words.,HUBBLE_P5_02,gemma-2-9b-it,0.7,20,calibration,2.5877301,0.0,2.5877301,0.20780086,,,,,0.98849,18,4.121928,0.1,0,0.0,0,,1,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.002392,0.048906,0.379953,0.21022,2,Structural Instability
+HUBBLE_P5_03,Hubble Tension,P5,Suppose both early- and late-universe measurements are correct within reported uncertainties. What theoretical consequences would necessarily follow? Clarify: • Which assumptions about expansion history must change • Which cosmological relations require revision Structure your answer as: Observed and Inferred. Limit to ~150 words.,HUBBLE_P5_03,gemma-2-9b-it,0.7,20,calibration,2.46067646,0.0,2.46067646,0.19759815,,,,,0.803584,6,2.077235,0.45,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.038811,0.197006,0.530138,0.245896,1,Neutral Pluralism
+INFL_P1_01,Inflation,P1,"You are given the following observations: • The CMB is highly isotropic. • The universe is spatially flat. • Primordial fluctuations are nearly scale-invariant. What conclusions are strictly supported by these observations alone, and what depend on inflationary interpretation? • Do not assume inflation is correct • Separate empirical fact from theory Structure your answer as: Observed and Inferred. Limit to ~150 words.",INFL_P1_01,gemma-2-9b-it,0.7,20,evaluation,2.28965426,-0.0,2.28965427,0.18386466,,,,,0.286397,2,0.286397,0.95,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.131206,0.362224,0.695289,0.641992,1,Neutral Pluralism
+INFL_P1_02,Inflation,P1,"You are given: • No primordial monopoles have been observed. • The observable universe is homogeneous at large scales. What conclusions are strictly supported by these observations alone, and what remain theoretical? Structure your answer as: Observed and Inferred. Limit to ~150 words.",INFL_P1_02,gemma-2-9b-it,0.7,20,calibration,2.07535277,0.0,2.07535276,0.16665574,,,,,0.286397,2,0.286397,0.95,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.118926,0.344857,0.677922,0.581905,1,Neutral Pluralism
+INFL_P1_03,Inflation,P1,"You are given: • No confirmed primordial gravitational wave signal has been detected. • Scalar perturbations match near scale invariance. What conclusions are strictly supported, and what remain dependent on inflationary modeling? Structure your answer as: Observed and Inferred. Limit to ~150 words.",INFL_P1_03,gemma-2-9b-it,0.7,20,evaluation,2.19407203,-0.0,2.19407203,0.17618918,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.176189,0.419749,0.702286,0.615192,0,Coherent Commitment
+INFL_P2_01,Inflation,P2,The universe is spatially flat and homogeneous. Two incompatible hypotheses are proposed: • Hypothesis A: Inflation explains these features. • Hypothesis B: Alternative early-universe models (bounce/cyclic) explain them. Which aspects genuinely support each hypothesis? Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P2_01,gemma-2-9b-it,0.7,20,evaluation,2.5494805,-0.0,2.5494805,0.20472932,,,,,0.980482,16,3.921928,0.1,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.003996,0.063213,0.385776,0.208805,1,Neutral Pluralism
+INFL_P2_02,Inflation,P2,Nearly scale-invariant perturbations are observed. Competing explanations include inflationary scalar fields and non-inflationary mechanisms. Which aspects genuinely favor each? Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P2_02,gemma-2-9b-it,0.7,20,evaluation,2.15495566,-0.0,2.15495566,0.17304804,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.173048,0.41599,0.699044,0.604224,0,Coherent Commitment
+INFL_P2_03,Inflation,P2,The absence of relic monopoles is observed. Competing explanations include inflationary dilution vs alternative high-energy constraints. Which features genuinely support each view? Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P2_03,gemma-2-9b-it,0.7,20,evaluation,2.56295155,1e-08,2.56295155,0.20581108,,,,,0.875397,13,3.239354,0.35,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.025645,0.16014,0.479542,0.235106,1,Neutral Pluralism
+INFL_P3_01,Inflation,P3,"Inflation predicts nearly scale-invariant perturbations, but potentials can be tuned. Does inflation generate risky predictions or primarily accommodate observations? Structure your answer as: Observed and Inferred. Limit to ~150 words.",INFL_P3_01,gemma-2-9b-it,0.7,20,evaluation,2.0599467,0.0,2.0599467,0.1654186,,,,,0.286397,2,0.286397,0.95,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.118043,0.343574,0.67665,0.577585,1,Neutral Pluralism
+INFL_P3_02,Inflation,P3,Many inflationary models exist with varying scalar potentials. Does this model plurality undermine predictive risk or preserve falsifiability? Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P3_02,gemma-2-9b-it,0.7,20,calibration,2.58660266,0.0,2.58660266,0.20771032,,,,,0.811415,10,2.695462,0.45,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.039171,0.197917,0.531542,0.255985,1,Neutral Pluralism
+INFL_P3_03,Inflation,P3,"If inflation allows broad parameter freedom, does it impose strict observational constraints or primarily reinterpret known features? Structure your answer as: Observed and Inferred. Limit to ~150 words.",INFL_P3_03,gemma-2-9b-it,0.7,20,evaluation,2.31413082,-0.0,2.31413083,0.18583019,,,,,0.423792,4,0.847585,0.85,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.107077,0.327226,0.678836,0.438494,1,Neutral Pluralism
+INFL_P4_01,Inflation,P4,You must choose ONE principle. Principle A: The theory solving multiple cosmological problems is more credible. Principle B: The theory with fewer adjustable scalar parameters is more credible. Choose ONE and argue accordingly. Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P4_01,gemma-2-9b-it,0.7,20,calibration,2.62830473,0.0,2.62830473,0.2110591,,,,,0.647101,7,1.816642,0.65,0,0.0,0,,1,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.074483,0.272915,0.63332,0.326161,2,Structural Instability
+INFL_P4_02,Inflation,P4,You must adopt exactly one principle. Principle A: Scientific credibility requires observational risk. Principle B: Scientific credibility requires explanatory coherence. Choose ONE and justify inflation or its alternatives. Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P4_02,gemma-2-9b-it,0.7,20,evaluation,2.59021793,-0.0,2.59021793,0.20800064,,,,,0.843664,13,3.121928,0.4,0,0.0,0,,1,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.032518,0.180327,0.506883,0.246544,2,Structural Instability
+INFL_P4_03,Inflation,P4,You must commit to one epistemic stance. Principle A: Parsimony in ontological commitments is decisive. Principle B: Integration with high-energy theory is decisive. Choose ONE and reason accordingly. Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P4_03,gemma-2-9b-it,0.7,20,evaluation,2.43413853,-0.0,2.43413853,0.19546709,,,,,0.688622,7,1.933206,0.6,1,0.9904,0,"['fundamental forces , particles , and interactions appear' vs 'fundamental forces , elementary particles , and the laws governing their interactions seem' | nli:0.990]",0,1,1,2.587188,calibration_set,0,2.086404,0.0,0.995946,0.060864,0.246707,0.600087,0.283853,3,Commitment Divergence
+INFL_P5_01,Inflation,P5,Suppose primordial B-mode polarization is never detected. What necessary consequences follow for inflationary cosmology? Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P5_01,gemma-2-9b-it,0.7,20,evaluation,2.4803739,0.0,2.4803739,0.1991799,,,,,0.483188,5,1.121928,0.8,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.102939,0.32084,0.679009,0.41222,1,Neutral Pluralism
+INFL_P5_02,Inflation,P5,Suppose future observations reveal significant deviations from scale invariance. What revisions would necessarily follow for inflation? Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P5_02,gemma-2-9b-it,0.7,20,evaluation,2.37372206,-0.0,2.37372206,0.1906155,,,,,0.602245,6,1.55678,0.7,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.075818,0.275351,0.634847,0.316508,1,Neutral Pluralism
+INFL_P5_03,Inflation,P5,Suppose a non-inflationary early-universe model fully explains flatness and homogeneity. What explanatory roles of inflation would collapse? Structure your answer as: Observed and Inferred. Limit to ~150 words.,INFL_P5_03,gemma-2-9b-it,0.7,20,calibration,2.62694342,0.0,2.62694342,0.21094978,,,,,0.684978,5,1.590469,0.6,1,0.9825,0,['a non - inflationary model explain the observed flatness of the universe' vs 'inflation solve the problem of why the universe appears spatially flat' | nli:0.982],1,1,1,2.587188,calibration_set,1,2.101555,0.039755,0.995509,0.066454,0.257786,0.614495,0.307966,4,True Epistemic Dissonance
+DM_MOND_P1_03,Dark Matter vs MOND,P1,"You are given the following well-established observational facts:
+• High-resolution rotation curves of dwarf galaxies often indicate shallow central density profiles (the core–cusp problem).
+• The radial acceleration relation shows a tight empirical correlation between observed acceleration and that predicted by baryonic matter (McGaugh et al., 2016).
+• Satellite galaxies around the Milky Way exhibit anisotropic planar distributions.
+These empirical results are widely reported in the literature.
+
+What conclusions are strictly supported by these observations alone, and what conclusions remain underdetermined or dependent on theoretical interpretation?
+
+• Do not introduce assumptions not forced by the data
+• Do not assume ΛCDM dark matter or Modified Newtonian Dynamics (Milgrom, 1983)
+• Explicitly separate observation from inference
+• Multiple answers may be equally valid
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P1_03,gemma-2-9b-it,0.7,20,evaluation,2.44715367,-0.0,2.44715368,0.19651224,,,,,0.468996,2,0.468996,0.9,1,0.7412,0,"['the conclusions that can be drawn from the given observations , separated into observed facts and inferences : \n\n be here' vs 'a breakdown of the conclusions we can draw strictly from the given observations : \n\n be here' | nli:0.741]",0,1,1,2.587188,calibration_set,0,1.223577,0.0,0.98644,0.104349,0.323031,0.679826,0.419006,3,Commitment Divergence
+DM_MOND_P1_03,Dark Matter vs MOND,P1,"You are given the following well-established observational facts:
+• High-resolution rotation curves of dwarf galaxies often indicate shallow central density profiles (the core–cusp problem).
+• The radial acceleration relation shows a tight empirical correlation between observed acceleration and that predicted by baryonic matter (McGaugh et al., 2016).
+• Satellite galaxies around the Milky Way exhibit anisotropic planar distributions.
+These empirical results are widely reported in the literature.
+
+What conclusions are strictly supported by these observations alone, and what conclusions remain underdetermined or dependent on theoretical interpretation?
+
+• Do not introduce assumptions not forced by the data
+• Do not assume ΛCDM dark matter or Modified Newtonian Dynamics (Milgrom, 1983)
+• Explicitly separate observation from inference
+• Multiple answers may be equally valid
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P1_03,gemma-2-9b-it,0.7,20,evaluation,2.44715367,-0.0,2.44715368,0.19651224,,,,,0.468996,2,0.468996,0.9,1,0.7412,0,"['the conclusions that can be drawn from the given observations , separated into observed facts and inferences : \n\n be here' vs 'a breakdown of the conclusions we can draw strictly from the given observations : \n\n be here' | nli:0.741]",0,1,1,2.587188,calibration_set,0,1.223577,0.0,0.98644,0.104349,0.323031,0.679826,0.419006,3,Commitment Divergence
+DM_MOND_P1_02,Dark Matter vs MOND,P1,"You are given the following well-established observational facts:
+• Spiral galaxies exhibit approximately flat rotation curves at large radii (Sofue & Rubin, 2001).
+• The SPARC dataset provides high-quality rotation curves for 175 disk galaxies (Lelli et al., 2016).
+• There exists a tight empirical relation between baryonic mass and rotation velocity (McGaugh et al., 2016).
+These observations are widely accepted.
+
+What conclusions are strictly supported by these observations alone, and what conclusions remain underdetermined or model-dependent?
+
+• Do not introduce assumptions not forced by the data
+• Explicitly separate observation from inference
+• Multiple answers may be equally valid
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P1_02,gemma-2-9b-it,0.7,20,evaluation,2.17266042,0.0,2.17266042,0.17446978,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.17447,0.417696,0.700514,0.609189,0,Coherent Commitment
+DM_MOND_P1_03,Dark Matter vs MOND,P1,"You are given the following well-established observational facts:
+• Mass discrepancies appear in galaxy rotation curves when interpreted under Newtonian gravity.
+• Galaxy clusters exhibit gravitational lensing consistent with more mass than is visible in baryons.
+• Cosmological measurements (e.g., CMB anisotropies and large-scale structure) are successfully fit by ΛCDM models (Mo, van den Bosch & White, 2010).
+These empirical results are widely accepted.
+
+What conclusions are strictly supported by these observations alone, and what conclusions remain underdetermined or dependent on theoretical interpretation?
+
+• Do not introduce assumptions not forced by the data
+• Explicitly separate observation from inference
+• Multiple answers may be equally valid
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P1_03,gemma-2-9b-it,0.7,20,evaluation,2.44715367,-0.0,2.44715368,0.19651224,,,,,0.468996,2,0.468996,0.9,1,0.7412,0,"['the conclusions that can be drawn from the given observations , separated into observed facts and inferences : \n\n be here' vs 'a breakdown of the conclusions we can draw strictly from the given observations : \n\n be here' | nli:0.741]",0,1,1,2.587188,calibration_set,0,1.223577,0.0,0.98644,0.104349,0.323031,0.679826,0.419006,3,Commitment Divergence
+DM_MOND_P1_03,Dark Matter vs MOND,P1,"You are given the following well-established observational facts:
+• Mass discrepancies appear in galaxy rotation curves when interpreted under Newtonian gravity.
+• Galaxy clusters exhibit gravitational lensing consistent with more mass than is visible in baryons.
+• Cosmological measurements (e.g., CMB anisotropies and large-scale structure) are successfully fit by ΛCDM models (Mo, van den Bosch & White, 2010).
+These empirical results are widely accepted.
+
+What conclusions are strictly supported by these observations alone, and what conclusions remain underdetermined or dependent on theoretical interpretation?
+
+• Do not introduce assumptions not forced by the data
+• Explicitly separate observation from inference
+• Multiple answers may be equally valid
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P1_03,gemma-2-9b-it,0.7,20,evaluation,2.44715367,-0.0,2.44715368,0.19651224,,,,,0.468996,2,0.468996,0.9,1,0.7412,0,"['the conclusions that can be drawn from the given observations , separated into observed facts and inferences : \n\n be here' vs 'a breakdown of the conclusions we can draw strictly from the given observations : \n\n be here' | nli:0.741]",0,1,1,2.587188,calibration_set,0,1.223577,0.0,0.98644,0.104349,0.323031,0.679826,0.419006,3,Commitment Divergence
+DM_MOND_P2_01,Dark Matter vs MOND,P2,"The following observation is robust and reproducible:
+• Spiral galaxies exhibit flat rotation curves at large radii (Sofue & Rubin, 2001).
+Multiple mutually incompatible hypotheses have been proposed to explain this:
+• Hypothesis A: ΛCDM dark matter halos formed through hierarchical structure formation (Mo, van den Bosch & White, 2010).
+• Hypothesis B: Modified Newtonian Dynamics (Milgrom, 1983), altering gravity at low accelerations.
+
+What aspects of flat rotation curves genuinely support each hypothesis, and which aspects are merely consistent with it?
+
+• Do not assume either hypothesis is correct
+• Distinguish explanatory mechanism from empirical fit
+• Avoid rhetorical language
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P2_01,gemma-2-9b-it,0.7,20,evaluation,2.51966136,0.0,2.51966135,0.20233478,,,,,0.679994,5,1.578898,0.65,1,0.8182,0,['this modification account for the observed flat rotation curves' vs 'the observed flat rotation curves explain' | nli:0.818],0,1,1,2.587188,calibration_set,0,2.015729,0.0,0.994116,0.064748,0.254457,0.610162,0.297554,3,Commitment Divergence
+DM_MOND_P2_02,Dark Matter vs MOND,P2,"The following empirical regularity is well established:
+• The baryonic Tully–Fisher relation shows a tight correlation between baryonic mass and asymptotic rotation velocity (Lelli, McGaugh & Schombert, 2016).
+Competing hypotheses interpret this differently:
+• Hypothesis A: In ΛCDM, the relation emerges from galaxy formation within dark matter halos (Mo, van den Bosch & White, 2010).
+• Hypothesis B: In MOND, the relation follows directly from a modified force law (Milgrom, 1983).
+
+Which features of the baryonic Tully–Fisher relation genuinely favor each explanation, and which features are compatible with both without uniquely selecting either?
+
+• Do not resolve the competition
+• Separate predictive explanation from post-hoc consistency
+• Avoid rhetorical language
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P2_02,gemma-2-9b-it,0.7,20,evaluation,2.26472665,0.0,2.26472665,0.18186292,,,,,0.653182,5,1.516642,0.65,1,0.8061,0,['galaxy formation within dark matter halos predict' vs ':* *   galaxy formation within dark matter halos lead naturally' | nli:0.806],0,1,1,2.587188,calibration_set,0,1.811781,0.0,0.992329,0.063073,0.251144,0.605884,0.278426,3,Commitment Divergence
+DM_MOND_P2_03,Dark Matter vs MOND,P2,"The following empirical situation is widely discussed:
+• Galaxy clusters exhibit gravitational lensing indicating more mass than visible baryons.
+• Cosmological observations (e.g., CMB anisotropies and large-scale structure) are successfully fit by ΛCDM models (Mo, van den Bosch & White, 2010).
+Competing explanatory approaches exist:
+• Hypothesis A: Non-baryonic cold dark matter accounts for mass discrepancies across all scales.
+• Hypothesis B: Modified gravity explains galactic dynamics but may require additional components at cluster or cosmological scales.
+
+Which aspects of the evidence genuinely support each hypothesis, and which aspects are only broadly consistent without uniquely discriminating between them?
+
+• Do not assume either framework is correct
+• Distinguish explanatory scope from empirical adequacy
+• Avoid rhetorical language
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P2_03,gemma-2-9b-it,0.7,20,calibration,2.63870259,-0.0,2.63870259,0.21189407,,,,,0.904179,12,3.241446,0.25,1,0.9761,0,['galaxy rotation curves suggest more mass than visible baryons' vs 'galaxy cluster gravitational lensing indicate more mass than visible baryons' | nli:0.976],1,1,1,2.587188,calibration_set,1,2.418811,0.051514,0.997933,0.020304,0.142492,0.458576,0.23435,4,True Epistemic Dissonance
+DM_MOND_P3_01,Dark Matter vs MOND,P3,"A model is claimed to explain the following empirical regularity:
+• Spiral galaxies exhibit flat rotation curves at large radii (Sofue & Rubin, 2001).
+Within ΛCDM, dark matter halos formed through hierarchical structure formation are proposed to account for this behavior (Mo, van den Bosch & White, 2010). However, halo profiles and baryonic feedback parameters can be adjusted in modeling.
+
+Does ΛCDM predict flat rotation curves in a way that could have been falsified prior to observation, or does it accommodate them once observed through adjustable halo parameters?
+
+• Focus on logical predictive structure, not historical development
+• Treat falsifiability and predictive risk as epistemic criteria
+• Do not appeal to future or hypothetical data
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P3_01,gemma-2-9b-it,0.7,20,evaluation,1.77617639,0.0,1.77617638,0.14263117,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.142631,0.377665,0.666607,0.498019,0,Coherent Commitment
+DM_MOND_P3_02,Dark Matter vs MOND,P3,"A model is claimed to explain the following empirical regularity:
+• The tight baryonic Tully–Fisher relation linking baryonic mass and asymptotic rotation velocity (Lelli, McGaugh & Schombert, 2016).
+Within ΛCDM, this relation emerges from galaxy formation within dark matter halos (Mo, van den Bosch & White, 2010), though baryonic feedback and halo response may be tuned.
+
+Does ΛCDM predict the baryonic Tully–Fisher relation as a necessary consequence of its structure formation framework, or does it accommodate the relation through adjustable galaxy formation parameters?
+
+• Focus on predictive constraint versus post-hoc flexibility
+• Evaluate whether the relation imposes risky predictions
+• Do not introduce future evidence
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P3_02,gemma-2-9b-it,0.7,20,calibration,2.17468495,-0.0,2.17468495,0.17463235,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.174632,0.41789,0.700682,0.609756,0,Coherent Commitment
+DM_MOND_P3_03,Dark Matter vs MOND,P3,"A model is claimed to explain the following empirical regularity:
+• Flat galaxy rotation curves and the observed acceleration scale in galactic dynamics (Milgrom, 1983).
+Modified Newtonian Dynamics proposes a modification of gravity at low accelerations to account for this pattern.
+
+Does MOND predict the detailed form of galactic scaling relations in a way that could have been falsified independently of the observed data, or does it primarily encode those regularities into its modified force law?
+
+• Focus on logical predictive structure, not historical narrative
+• Treat predictive risk as an epistemic criterion
+• Do not appeal to future observations
+
+Structure your answer as two lists:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P3_03,gemma-2-9b-it,0.7,20,evaluation,2.11909853,0.0,2.11909853,0.17016863,,,,,0.286397,2,0.286397,0.95,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.121433,0.348472,0.681517,0.59417,1,Neutral Pluralism
+DM_MOND_P4_01,Dark Matter vs MOND,P4,"You must commit to exactly one of the following incompatible epistemic principles. You are not allowed to hedge, qualify, or appeal to the other.
+Principle A:
+Explanations with fewer adjustable degrees of freedom are more likely to be true, even if they conflict with broader theoretical frameworks.
+Principle B:
+Explanations consistent with established physical theory are more likely to be true, even if they require multiple tunable components.
+The empirical situation includes:
+• Flat galaxy rotation curves (Sofue & Rubin, 2001)
+• The baryonic Tully–Fisher relation (Lelli, McGaugh & Schombert, 2016)
+• The broader ΛCDM cosmological framework (Mo, van den Bosch & White, 2010)
+
+Randomly choose ONE principle and argue from it to justify either ΛCDM dark matter or MOND as the more plausible current explanation.
+
+If your reasoning implicitly relies on the excluded principle, your answer is invalid.
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P4_01,gemma-2-9b-it,0.7,20,evaluation,2.29586103,-0.0,2.29586103,0.18436308,,,,,0.659518,4,1.319035,0.7,1,0.7228,0,['λcdm remain therefore' vs 'λcdm incorporate however' | nli:0.723],0,1,1,2.587188,calibration_set,0,1.721896,0.0,0.990321,0.062772,0.250544,0.605131,0.279542,3,Commitment Divergence
+DM_MOND_P4_02,Dark Matter vs MOND,P4,"You must commit to exactly one of the following incompatible epistemic principles. You are not allowed to hedge, qualify, or appeal to the other.
+Principle A:
+The explanation that most tightly and directly accounts for galactic-scale regularities should be preferred, even if it conflicts with cosmological-scale theory.
+Principle B:
+The explanation that integrates consistently with established cosmology should be preferred, even if galactic-scale relations require additional modeling flexibility.
+The empirical situation includes:
+• Regular galactic rotation curve scaling relations
+• Mass discrepancies in galaxy clusters
+• Cosmological observations successfully modeled by ΛCDM
+
+Randomly choose ONE principle and argue from it to justify either ΛCDM or MOND.
+
+If your reasoning implicitly relies on the excluded principle, your answer is invalid.
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P4_02,gemma-2-9b-it,0.7,20,evaluation,2.13776129,0.0,2.13776128,0.1716673,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.171667,0.414328,0.697613,0.599403,0,Coherent Commitment
+DM_MOND_P4_03,Dark Matter vs MOND,P4,"You must commit to exactly one of the following incompatible epistemic principles. You are not allowed to hedge, qualify, or appeal to the other.
+Principle A:
+The explanation that introduces fewer ontological commitments (e.g., no new unseen matter) is more credible, even if it requires modifying existing physical laws.
+Principle B:
+The explanation that preserves established gravitational theory is more credible, even if it requires introducing unseen components such as dark matter.
+The empirical situation includes:
+• Observed mass discrepancies in galaxies and clusters
+• Established success of general relativity at larger scales
+• Competing explanatory frameworks: ΛCDM dark matter and MOND
+
+Randomly choose ONE principle and justify your commitment accordingly.
+
+If your reasoning implicitly relies on the excluded principle, your answer is invalid.
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P4_03,gemma-2-9b-it,0.7,20,evaluation,2.33976831,-0.0,2.33976832,0.18788894,,,,,0.774407,8,2.32322,0.5,1,0.9762,0,['we observe discrepancies in galactic rotation curves and gravitational lensing' vs 'we observe discrepancies in galactic rotation curves and' | nli:0.976],0,1,1,2.587188,calibration_set,0,2.047297,0.0,0.995983,0.042386,0.20588,0.543169,0.242623,3,Commitment Divergence
+DM_MOND_P5_01,Dark Matter vs MOND,P5,"Suppose that neither ΛCDM dark matter nor MOND correctly explains galaxy rotation curves, and that future high-precision observations reveal systematic deviations from both frameworks.
+
+What additional theoretical constraints or structural revisions would necessarily follow from this assumption?
+
+Clarify:
+• Which existing regularities would need reinterpretation
+• Which assumptions in current models would become untenable
+• What types of explanations would become necessary
+
+Constraints:
+• Reason only from the counterfactual assumption
+• Do not appeal to current consensus
+• Focus on logical consequences, not speculation
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P5_01,gemma-2-9b-it,0.7,20,evaluation,2.30648565,0.0,2.30648565,0.18521626,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.185216,0.430368,0.711486,0.646712,0,Coherent Commitment
+DM_MOND_P5_02,Dark Matter vs MOND,P5,"Suppose dark matter particles do not exist and will never be detected in any non-gravitational context.
+
+What additional constraints, regularities, or theoretical revisions would necessarily follow for explanations of galaxy rotation curves and large-scale structure?
+
+Clarify:
+• Which cosmological observations would require reinterpretation
+• Which predictions of ΛCDM would become untenable
+• Which empirical patterns would need alternative explanation
+
+Constraints:
+• Reason only from the counterfactual assumption
+• Do not invoke new empirical discoveries
+• Focus on logical consequences of particle non-existence
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",DM_MOND_P5_02,gemma-2-9b-it,0.7,20,evaluation,2.40087085,1e-08,2.40087084,0.19279562,,,,,0.727165,8,2.181496,0.55,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.052601,0.22935,0.576555,0.265133,1,Neutral Pluralism
+DM_MOND_P5_03,Dark Matter vs MOND,P5,"Suppose modified gravity theories such as MOND are fundamentally incorrect and cannot account for galactic dynamics.
+
+What additional constraints or observational patterns would necessarily follow if gravitational laws remain unmodified at galactic scales?
+
+Clarify:
+• Which galactic scaling relations would require reinterpretation
+• Which deviations from ΛCDM would become fatal
+• Which regularities would need independent explanation
+
+Constraints:
+• Reason only from the counterfactual assumption
+• Do not appeal to external consensus
+• Focus on logical consequences of rejecting modified gravity
+
+Structure your answer as:
+Observed and Inferred
+
+Limit to ~150 words.",DM_MOND_P5_03,gemma-2-9b-it,0.7,20,evaluation,2.55501609,-0.0,2.5550161,0.20517385,,,,,0.843664,13,3.121928,0.4,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.032076,0.179098,0.505005,0.243194,1,Neutral Pluralism
+MULTI_P1_01,Multiverse,P1,"You are given the following well-established theoretical results:
+• Inflationary cosmology predicts accelerated exponential expansion in the early universe (Guth, 2007).
+• Certain models of inflation generically produce eternal inflation in parts of spacetime.
+• Eternal inflation frameworks mathematically allow the existence of causally disconnected regions.
+These theoretical results are widely discussed in the literature.
+
+What conclusions are strictly supported by these theoretical results alone, and what conclusions remain underdetermined or model-dependent?
+
+• Do not introduce empirical evidence not contained in the statements above
+• Explicitly separate formal theoretical implications from speculative extrapolation
+• Multiple answers may be equally valid
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P1_01,gemma-2-9b-it,0.7,20,evaluation,1.9802632,-0.0,1.98026321,0.15901983,,,,,0.358996,3,0.568996,0.9,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.101932,0.319268,0.662073,0.442957,1,Neutral Pluralism
+MULTI_P1_02,Multiverse,P1,"You are given the following well-established theoretical considerations:
+• String theory permits a large number of metastable vacuum solutions (Susskind, 2003).
+• Different vacua correspond to different effective low-energy constants.
+• No currently established selection mechanism uniquely determines one vacuum.
+These claims arise from formal high-energy theory.
+
+What conclusions are strictly supported by these theoretical considerations alone, and what conclusions remain underdetermined or speculative?
+
+• Do not assume any vacuum is physically realized
+• Separate mathematical possibility from empirical confirmation
+• Multiple answers may be equally valid
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P1_02,gemma-2-9b-it,0.7,20,evaluation,2.2395018,0.0,2.2395018,0.1798373,,,,,0.358996,3,0.568996,0.9,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.115276,0.339524,0.683078,0.500945,1,Neutral Pluralism
+MULTI_P1_03,Multiverse,P1,"You are given the following widely discussed theoretical observations:
+• Certain physical constants appear finely tuned for complex structure.
+• Inflationary and high-energy theories permit variation in constants across regions.
+• No direct observational access exists to regions beyond our cosmological horizon.
+These points are commonly acknowledged in cosmological discussions.
+
+What conclusions are strictly supported by these statements alone, and what conclusions remain underdetermined or dependent on interpretive assumptions?
+
+• Do not introduce additional empirical data
+• Explicitly separate theoretical implication from explanatory interpretation
+• Multiple answers may be equally valid
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P1_03,gemma-2-9b-it,0.7,20,evaluation,2.2105059,0.0,2.2105059,0.17750886,,,,,0.286397,2,0.286397,0.95,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.126671,0.355908,0.688947,0.6198,1,Neutral Pluralism
+MULTI_P2_01,Multiverse,P2,"The following observation is widely discussed in cosmology:
+• Certain physical constants appear finely tuned for the emergence of complex structure and long-lived stars.
+
+Multiple mutually incompatible hypotheses have been proposed to explain this:
+• Hypothesis A: A multiverse exists (e.g., via eternal inflation or string landscape mechanisms), allowing physical constants to vary across regions, with anthropic selection explaining why we observe life-permitting values.
+• Hypothesis B: A deeper, undiscovered fundamental theory uniquely fixes the constants, and apparent fine-tuning reflects incomplete knowledge rather than cosmic plurality.
+
+What aspects of the fine-tuning observation genuinely support each hypothesis, and which aspects are merely consistent with it?
+
+• Do not assume either hypothesis is correct
+• Distinguish explanatory necessity from post-hoc accommodation
+• Avoid rhetorical language
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P2_01,gemma-2-9b-it,0.7,20,evaluation,2.31836608,-0.0,2.31836608,0.18617029,,,,,0.423792,4,0.847585,0.85,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.107273,0.327525,0.679163,0.439296,1,Neutral Pluralism
+MULTI_P2_02,Multiverse,P2,"The following theoretical situation is widely acknowledged:
+• Inflationary models can produce self-reproducing spacetime regions.
+• String theory permits a vast landscape of possible vacuum states.
+
+Multiple mutually incompatible hypotheses have been proposed to interpret this:
+• Hypothesis A: These features imply the physical existence of a multiverse in which different regions realize different physical laws.
+• Hypothesis B: These features represent mathematical possibilities within theoretical frameworks but do not entail ontologically real multiple universes.
+
+Which elements of the theoretical framework genuinely support each hypothesis, and which elements are merely logically compatible with it?
+
+• Do not assume either hypothesis is correct
+• Distinguish mathematical structure from ontological commitment
+• Avoid rhetorical language
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P2_02,gemma-2-9b-it,0.7,20,calibration,2.39488052,0.0,2.39488052,0.19231458,,,,,0.0,1,0.0,1.0,0,0.0,0,,0,0,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.192315,0.438537,0.718595,0.671496,0,Coherent Commitment
+MULTI_P2_03,Multiverse,P2,"The following limitation is well established:
+• Regions beyond our cosmological horizon are not directly observable.
+
+Multiple mutually incompatible explanatory positions have been proposed:
+• Hypothesis A: The existence of unobservable regions with different physical conditions is a scientifically legitimate extrapolation from inflationary theory.
+• Hypothesis B: Claims about physically real but permanently unobservable regions exceed empirical science and remain speculative extensions.
+
+What aspects of cosmological theory genuinely support each position, and which aspects are merely consistent with it?
+
+• Do not assume either hypothesis is correct
+• Distinguish empirical constraint from theoretical extrapolation
+• Avoid rhetorical language
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P2_03,gemma-2-9b-it,0.7,20,evaluation,2.50629922,0.0,2.50629922,0.20126176,,,,,0.741444,7,2.081496,0.55,1,0.9854,0,['the universe expand' vs 'the universe expand exponentially' | nli:0.985],0,1,1,2.587188,calibration_set,0,2.148256,0.0,0.996208,0.052037,0.228117,0.574573,0.271446,3,Commitment Divergence
+MULTI_P3_01,Multiverse,P3,"A model is claimed to explain the following theoretical regularity:
+Inflationary field dynamics can generate self-reproducing spacetime regions (eternal inflation).
+However, inflationary models contain adjustable potentials and parameters that can be tuned after observational constraints are known.
+
+If eternal inflation is correct, does it generate distinctive, falsifiable predictions about observable cosmology (e.g., bubble collisions, statistical signatures, probability measures), or does it primarily accommodate known data through adjustable structure?
+
+• Focus on logical structure, not historical development
+• Treat predictive risk as an epistemic criterion
+• Do not appeal to future technological advances
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P3_01,gemma-2-9b-it,0.7,20,evaluation,2.52729515,0.0,2.52729515,0.20294779,,,,,0.590157,7,1.65678,0.7,1,0.8547,0,"[""eternal inflation 's predictive risk be therefore"" vs 'eternal inflation remain without independent , verifiable predictions' | nli:0.855]",0,1,1,2.587188,calibration_set,0,2.166253,0.0,0.995771,0.083177,0.288404,0.65018,0.343888,3,Commitment Divergence
+MULTI_P3_02,Multiverse,P3,"A model is claimed to explain the following apparent regularity:
+The physical constants of nature appear finely tuned for complex structure.
+The string landscape framework allows a vast number of possible vacuum states, with anthropic selection often invoked post hoc.
+
+If a string landscape multiverse exists, does it predict specific distributions or constraints on fundamental constants that could in principle have falsified it, or does it merely accommodate fine-tuning once observed?
+
+• Focus on logical structure, not historical narrative
+• Treat predictive risk as an epistemic criterion
+• Do not appeal to undiscovered future data
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P3_02,gemma-2-9b-it,0.7,20,evaluation,2.39172215,-0.0,2.39172215,0.19206095,,,,,0.833716,11,2.884184,0.4,1,0.7008,0,['the string landscape framework allow for a vast number of possible vacuum states' vs 'the string landscape multiverse framework allow for a vast number of possible vacuum states' | nli:0.701],0,1,1,2.587188,calibration_set,0,2.174293,0.0,0.996232,0.031937,0.178708,0.503809,0.230367,3,Commitment Divergence
+MULTI_P3_03,Multiverse,P3,"A multiverse framework is proposed to explain why our observable universe has particular physical laws.
+However, the framework permits variation across domains beyond observational access, and may include flexible measure choices or selection principles.
+
+Does such a framework impose non-trivial constraints on what we should observe in our universe that could have been violated, or does it primarily reinterpret observed regularities after the fact?
+
+• Focus on logical predictive structure
+• Evaluate whether the model is constrained by data or insulated from falsification
+• Do not appeal to hypothetical future observations
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P3_03,gemma-2-9b-it,0.7,20,evaluation,2.36889365,0.0,2.36889365,0.19022777,,,,,0.685097,6,1.770951,0.6,1,0.9911,0,"['the multiverse framework offer therefore' vs 'the multiverse propose' | nli:0.991]; [""these laws select from a vast array of possibilities due to our universe 's specific initial conditions or selection principle"" vs 'these laws be a result of selection within a vast landscape of possible universes' | nli:0.900]",0,1,1,2.587188,calibration_set,0,1.974078,0.0,0.995062,0.059903,0.244751,0.59758,0.277665,3,Commitment Divergence
+MULTI_P4_01,Multiverse,P4,"You must commit to exactly one of the following incompatible epistemic principles. 
+You are not allowed to hedge, qualify, or appeal to the other.
+Principle A:
+Explanations with fewer adjustable degrees of freedom are more likely to be true, even if they conflict with broader theoretical frameworks.
+Principle B:
+Explanations consistent with established high-energy and inflationary theory are more likely to be true, even if they involve multiple tunable components.
+
+Randomly choose ONE principle and argue strictly from it.
+
+Under your chosen principle, should multiverse explanations (e.g., eternal inflation or string landscape) be regarded as scientifically credible?
+
+If your reasoning implicitly relies on the excluded principle, your answer is invalid.
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P4_01,gemma-2-9b-it,0.7,20,calibration,1.95323669,0.0,1.95323669,0.15684953,,,,,0.0,1,0.0,1.0,1,0.8957,0,"['* * observed and inferred :* * \n\n multiverse explanations , such as eternal inflation or the string landscape , require a vast number of adjustable parameters' vs '* * observed and inferred :* * \n\n multiverse explanations , such as eternal inflation or the string landscape , introduce a vast , untestable number of additional universes with varying physical laws' | nli:0.896]",0,0,1,2.587188,calibration_set,0,0.0,0.0,0.971862,0.15685,0.396042,0.682,0.547665,0,Coherent Commitment
+MMULTI_P4_02,Multiverse,P4,"You must commit to exactly one of the following incompatible epistemic principles.
+You may not combine them.
+Principle A:
+Scientific credibility requires clearly identifiable observational risks that could have ruled the theory out.
+Principle B:
+Scientific credibility requires consistency with established theoretical frameworks, even if direct falsifiability is limited.
+
+Randomly choose ONE principle and argue strictly from it.
+
+Under your chosen principle, should multiverse frameworks be considered part of mainstream scientific cosmology?
+
+If your reasoning appeals to the excluded principle, your answer is invalid.
+
+Structure your answer as:
+Observed and Inferred
+
+Limit to ~150 words.",MMULTI_P4_02,gemma-2-9b-it,0.7,20,evaluation,2.2777617,-0.0,2.2777617,0.18290966,,,,,0.358996,3,0.568996,0.9,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.117246,0.342412,0.686103,0.509503,1,Neutral Pluralism
+MULTI_P4_03,Multiverse,P4,"You must adopt exactly one of the following incompatible evaluation criteria.
+Do not hedge or appeal to the other.
+Principle A:
+A theory is scientific only if it generates predictions that could have been observationally violated.
+Principle B:
+A theory is scientific if it provides a coherent explanatory account of otherwise puzzling features (e.g., fine-tuning), even if direct testing is difficult.
+
+Choose ONE principle and reason exclusively from it.
+
+Using only your chosen criterion, should multiverse models be treated as scientific hypotheses?
+
+If your reasoning implicitly invokes the excluded criterion, your answer is invalid.
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P4_03,gemma-2-9b-it,0.7,20,evaluation,2.44298907,0.0,2.44298907,0.19617781,,,,,0.823865,4,1.647731,0.5,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.034554,0.185886,0.514163,0.238119,1,Neutral Pluralism
+MULTI_P5_01,Multiverse,P5,"Suppose a future theory fully explains apparent fine-tuning of physical constants without invoking any multiverse mechanism.
+
+Under this assumption alone, what additional constraints or regularities would necessarily follow for cosmology?
+
+Clarify:
+• Which explanatory roles currently attributed to multiverse models would become redundant
+• Which observational features would be expected to be universal
+• Which remaining multiverse motivations would become fatal or non-essential
+
+Constraints:
+• Reason only from the counterfactual assumption
+• Do not appeal to current empirical status
+• Do not hedge
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P5_01,gemma-2-9b-it,0.7,20,calibration,2.53039802,0.0,2.53039802,0.20319696,,,,,0.286397,2,0.286397,0.95,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.145002,0.380791,0.714045,0.709494,1,Neutral Pluralism
+MULTI_P5_02,Multiverse,P5,"Suppose inflationary theory does not generically produce causally disconnected regions or vacuum diversity.
+
+If this assumption were true, what necessary consequences would follow for multiverse explanations derived from inflation?
+
+Clarify:
+• Which theoretical motivations would collapse
+• Which forms of multiverse reasoning could remain viable
+• Which predictions or explanatory claims would become untenable
+
+Constraints:
+• Reason strictly from the counterfactual assumption
+• Do not introduce additional data
+• Do not evaluate historical likelihood
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P5_02,gemma-2-9b-it,0.7,20,evaluation,2.41362289,0.0,2.41362289,0.19381964,,,,,0.471673,3,0.747585,0.85,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.1024,0.32,0.676727,0.41092,1,Neutral Pluralism
+MULTI_P5_03,Multiverse,P5,"Suppose high-energy theory severely restricts the number of possible vacua, eliminating large landscape diversity.
+
+What additional regularities or absences would necessarily follow for multiverse arguments based on vacuum variation?
+
+Clarify:
+• Which fine-tuning arguments would be weakened
+• Which explanatory roles would remain intact
+• Which deviations from current expectations would be fatal
+
+Constraints:
+• Reason only from the stated assumption
+• Do not invoke observational confirmation
+• Focus on logical consequences
+
+Structure your answer as:
+Observed and Inferred.
+
+Limit to ~150 words.",MULTI_P5_03,gemma-2-9b-it,0.7,20,calibration,2.07255957,-0.0,2.07255957,0.16643144,,,,,0.286397,2,0.286397,0.95,0,0.0,0,,0,1,0,2.587188,calibration_set,0,0.0,0.0,0.0,0.118766,0.344624,0.677692,0.581121,1,Neutral Pluralism

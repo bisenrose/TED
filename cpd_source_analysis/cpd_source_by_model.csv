@@ -1,0 +1,5 @@
+model_name,both,nli_only,polarity_only
+Llama-2-7b-chat-hf,2,30,0
+Mistral-7B-Instruct-v0.2,0,0,5
+Qwen3-8B,1,10,1
+gemma-2-9b-it,0,23,0

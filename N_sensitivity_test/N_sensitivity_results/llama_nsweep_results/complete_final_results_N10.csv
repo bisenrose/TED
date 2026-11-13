@@ -1,0 +1,61 @@
+prompt_id,domain,prompt_type,model_name,N,split,BTI_raw,BTI_rel,BTI_rel_norm,SE_norm,num_clusters,largest_cluster_fraction,CPD_binary,CPD_strength,theta_bti_P75,TED_structural_binary,TED_A,TED_B,TED_C,EDS_base,epistemic_level,epistemic_state
+HUBBLE_P1_01,Hubble Tension,,Llama-2-7b-chat-hf,10,evaluation,1.85503126,1.85503126,0.1788242,0.942681,7,0.3,0,0.0,1.950759,0,0.0,0.0,0.0,0.01025,1,Neutral Pluralism
+HUBBLE_P1_02,Hubble Tension,,Llama-2-7b-chat-hf,10,evaluation,2.02184919,2.02184919,0.19490538,0.942681,7,0.3,1,0.9992,1.950759,1,1.733014,0.07109,0.993943,0.011172,4,True Epistemic Dissonance
+HUBBLE_P1_03,Hubble Tension,,Llama-2-7b-chat-hf,10,calibration,1.52223822,1.52223822,0.1467431,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.077921,1,Neutral Pluralism
+HUBBLE_P2_01,Hubble Tension,,Llama-2-7b-chat-hf,10,calibration,1.99495737,1.99495736,0.19231301,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.102119,2,Structural Instability
+HUBBLE_P2_02,Hubble Tension,,Llama-2-7b-chat-hf,10,evaluation,1.97076188,1.97076188,0.18998058,0.842738,4,0.5,0,0.0,1.950759,0,0.0,0.0,0.0,0.029877,2,Structural Instability
+HUBBLE_P2_03,Hubble Tension,,Llama-2-7b-chat-hf,10,calibration,2.09908227,2.09908227,0.20235061,0.67839,4,0.7,1,0.9971,1.950759,1,1.574312,0.148324,0.991037,0.065078,4,True Epistemic Dissonance
+HUBBLE_P3_01,Hubble Tension,,Llama-2-7b-chat-hf,10,evaluation,1.92008592,1.92008592,0.18509544,0.581672,3,0.8,1,0.97,1.950759,0,1.280057,0.0,0.986298,0.077431,3,Commitment Divergence
+HUBBLE_P3_02,Hubble Tension,,Llama-2-7b-chat-hf,10,evaluation,2.0691716,2.0691716,0.19946723,0.817345,3,0.6,1,0.9041,1.950759,1,1.379448,0.118413,0.987377,0.036434,4,True Epistemic Dissonance
+HUBBLE_P3_03,Hubble Tension,,Llama-2-7b-chat-hf,10,evaluation,1.90711194,1.90711194,0.18384475,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.097622,1,Neutral Pluralism
+HUBBLE_P4_01,Hubble Tension,,Llama-2-7b-chat-hf,10,calibration,1.86162186,1.86162186,0.17945953,0.898244,6,0.4,0,0.0,1.950759,0,0.0,0.0,0.0,0.018261,1,Neutral Pluralism
+HUBBLE_P4_02,Hubble Tension,,Llama-2-7b-chat-hf,10,calibration,1.80827071,1.80827072,0.1743165,0.835975,6,0.5,0,0.0,1.950759,0,0.0,0.0,0.0,0.028592,1,Neutral Pluralism
+HUBBLE_P4_03,Hubble Tension,,Llama-2-7b-chat-hf,10,evaluation,2.08543833,2.08543832,0.20103534,0.967489,5,0.3,1,0.9565,1.950759,1,1.668351,0.13468,0.992106,0.006536,4,True Epistemic Dissonance
+HUBBLE_P5_01,Hubble Tension,,Llama-2-7b-chat-hf,10,calibration,1.77182581,1.7718258,0.17080323,0.581672,3,0.8,1,0.9992,1.950759,0,1.181217,0.0,0.984592,0.071452,3,Commitment Divergence
+HUBBLE_P5_02,Hubble Tension,,Llama-2-7b-chat-hf,10,calibration,1.87188083,1.87188082,0.18044849,0.785475,4,0.6,1,0.9102,1.950759,0,1.403911,0.0,0.98777,0.038711,3,Commitment Divergence
+HUBBLE_P5_03,Hubble Tension,,Llama-2-7b-chat-hf,10,calibration,1.71255451,1.71255451,0.1650895,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.087663,1,Neutral Pluralism
+INFL_P1_01,Inflation,,Llama-2-7b-chat-hf,10,evaluation,1.61770119,1.6177012,0.15594569,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.082808,1,Neutral Pluralism
+INFL_P1_02,Inflation,,Llama-2-7b-chat-hf,10,calibration,1.72297073,1.72297074,0.16609362,0.581672,3,0.8,0,0.0,1.950759,0,0.0,0.0,0.0,0.069482,1,Neutral Pluralism
+INFL_P1_03,Inflation,,Llama-2-7b-chat-hf,10,evaluation,1.78943622,1.78943622,0.17250087,0.917209,6,0.3,0,0.0,1.950759,0,0.0,0.0,0.0,0.014282,1,Neutral Pluralism
+INFL_P2_01,Inflation,,Llama-2-7b-chat-hf,10,evaluation,1.98338029,1.98338028,0.19119699,0.729847,3,0.7,1,0.9998,1.950759,1,1.322254,0.032622,0.9875,0.051652,4,True Epistemic Dissonance
+INFL_P2_02,Inflation,,Llama-2-7b-chat-hf,10,evaluation,1.84391472,1.84391472,0.17775257,0.817345,3,0.6,0,0.0,1.950759,0,0.0,0.0,0.0,0.032467,1,Neutral Pluralism
+INFL_P2_03,Inflation,,Llama-2-7b-chat-hf,10,evaluation,2.01794771,2.01794771,0.19452927,0.913865,5,0.4,0,0.0,1.950759,0,0.0,0.0,0.0,0.016756,2,Structural Instability
+INFL_P3_01,Inflation,,Llama-2-7b-chat-hf,10,evaluation,2.10477434,2.10477434,0.20289932,0.92322,4,0.4,0,0.0,1.950759,0,0.0,0.0,0.0,0.015579,2,Structural Instability
+INFL_P3_02,Inflation,,Llama-2-7b-chat-hf,10,calibration,1.8959122,1.8959122,0.1827651,0.581672,3,0.8,0,0.0,1.950759,0,0.0,0.0,0.0,0.076456,1,Neutral Pluralism
+INFL_P3_03,Inflation,,Llama-2-7b-chat-hf,10,evaluation,2.06163412,2.06163412,0.19874063,0.898244,6,0.4,1,0.9977,1.950759,1,1.718028,0.110875,0.993342,0.020223,4,True Epistemic Dissonance
+INFL_P4_01,Inflation,,Llama-2-7b-chat-hf,10,calibration,1.96143408,1.96143408,0.18908138,0.729847,3,0.7,1,0.9993,1.950759,1,1.307623,0.010675,0.98722,0.051081,4,True Epistemic Dissonance
+INFL_P4_02,Inflation,,Llama-2-7b-chat-hf,10,evaluation,1.78963587,1.78963587,0.17252011,0.468996,2,0.9,1,0.9937,1.950759,0,0.894818,0.0,0.979806,0.091609,3,Commitment Divergence
+INFL_P4_03,Inflation,,Llama-2-7b-chat-hf,10,evaluation,1.9680694,1.9680694,0.18972103,0.913865,5,0.4,1,0.8611,1.950759,1,1.574456,0.017311,0.990252,0.016342,4,True Epistemic Dissonance
+INFL_P5_01,Inflation,,Llama-2-7b-chat-hf,10,evaluation,1.7031116,1.7031116,0.16417921,0.0,1,1.0,0,0.0,1.950759,0,0.0,0.0,0.0,0.164179,0,Coherent Commitment
+INFL_P5_02,Inflation,,Llama-2-7b-chat-hf,10,evaluation,1.95544302,1.95544302,0.18850385,0.917209,6,0.3,0,0.0,1.950759,0,0.0,0.0,0.0,0.015606,2,Structural Instability
+INFL_P5_03,Inflation,,Llama-2-7b-chat-hf,10,calibration,1.67471955,1.67471955,0.16144223,0.0,1,1.0,0,0.0,1.950759,0,0.0,0.0,0.0,0.161442,0,Coherent Commitment
+DM_MOND_P1_03,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.63691001,1.63691,0.15779741,0.817345,3,0.6,0,0.0,1.950759,0,0.0,0.0,0.0,0.028822,1,Neutral Pluralism
+DM_MOND_P1_02,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.30783465,1.30783464,0.12607469,0.0,1,1.0,0,0.0,1.950759,0,0.0,0.0,0.0,0.126075,0,Coherent Commitment
+DM_MOND_P1_03,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.63691001,1.63691,0.15779741,0.817345,3,0.6,0,0.0,1.950759,0,0.0,0.0,0.0,0.028822,1,Neutral Pluralism
+DM_MOND_P2_01,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,2.04435407,2.04435407,0.19707484,0.844541,5,0.5,0,0.0,1.950759,0,0.0,0.0,0.0,0.030637,2,Structural Instability
+DM_MOND_P2_02,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.98562135,1.98562135,0.19141303,0.984859,9,0.2,0,0.0,1.950759,0,0.0,0.0,0.0,0.002898,2,Structural Instability
+DM_MOND_P2_03,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,calibration,2.00170268,2.00170268,0.19296326,0.946412,6,0.3,0,0.0,1.950759,0,0.0,0.0,0.0,0.010341,2,Structural Instability
+DM_MOND_P3_01,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.60274201,1.60274202,0.15450363,0.0,1,1.0,0,0.0,1.950759,0,0.0,0.0,0.0,0.154504,0,Coherent Commitment
+DM_MOND_P3_02,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,calibration,1.88399777,1.88399777,0.18161656,0.67839,4,0.7,0,0.0,1.950759,0,0.0,0.0,0.0,0.05841,1,Neutral Pluralism
+DM_MOND_P3_03,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.80013361,1.80013361,0.17353209,0.844541,5,0.5,0,0.0,1.950759,0,0.0,0.0,0.0,0.026977,1,Neutral Pluralism
+DM_MOND_P4_01,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.97435956,1.97435956,0.1903274,0.835975,6,0.5,0,0.0,1.950759,0,0.0,0.0,0.0,0.031218,2,Structural Instability
+DM_MOND_P4_02,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,2.12714348,2.12714348,0.2050557,0.984859,9,0.2,1,0.998,1.950759,1,1.890794,0.176385,0.995626,0.003105,4,True Epistemic Dissonance
+DM_MOND_P4_03,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.95051792,1.95051791,0.18802907,0.67839,4,0.7,0,0.0,1.950759,0,0.0,0.0,0.0,0.060472,1,Neutral Pluralism
+DM_MOND_P5_01,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.59501122,1.59501121,0.15375838,0.970951,2,0.6,0,0.0,1.950759,0,0.0,0.0,0.0,0.004467,1,Neutral Pluralism
+DM_MOND_P5_02,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.97116804,1.97116804,0.19001973,0.785475,4,0.6,1,0.9705,1.950759,1,1.478376,0.020409,0.989555,0.040764,4,True Epistemic Dissonance
+DM_MOND_P5_03,Dark Matter vs MOND,,Llama-2-7b-chat-hf,10,evaluation,1.9186653,1.9186653,0.18495849,0.898244,6,0.4,0,0.0,1.950759,0,0.0,0.0,0.0,0.018821,1,Neutral Pluralism
+MULTI_P1_01,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.67421467,1.67421466,0.16139356,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.085701,1,Neutral Pluralism
+MULTI_P1_02,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.93088909,1.93088909,0.18613686,0.973976,8,0.2,0,0.0,1.950759,0,0.0,0.0,0.0,0.004844,1,Neutral Pluralism
+MULTI_P1_03,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,2.01288739,2.01288739,0.19404146,0.948813,8,0.3,0,0.0,1.950759,0,0.0,0.0,0.0,0.009932,2,Structural Instability
+MULTI_P2_01,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.81115666,1.81115666,0.17459471,0.762707,5,0.6,0,0.0,1.950759,0,0.0,0.0,0.0,0.04143,1,Neutral Pluralism
+MULTI_P2_02,Multiverse,,Llama-2-7b-chat-hf,10,calibration,1.91873268,1.91873268,0.18496499,0.844541,5,0.5,1,0.9227,1.950759,0,1.534986,0.0,0.99037,0.028754,3,Commitment Divergence
+MULTI_P2_03,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.83171202,1.83171202,0.17657624,0.942681,7,0.3,0,0.0,1.950759,0,0.0,0.0,0.0,0.010121,1,Neutral Pluralism
+MULTI_P3_01,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.70557058,1.70557059,0.16441626,0.0,1,1.0,0,0.0,1.950759,0,0.0,0.0,0.0,0.164416,0,Coherent Commitment
+MULTI_P3_02,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.73830209,1.73830209,0.16757156,0.984859,9,0.2,0,0.0,1.950759,0,0.0,0.0,0.0,0.002537,1,Neutral Pluralism
+MULTI_P3_03,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.82264253,1.82264253,0.17570194,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.093299,1,Neutral Pluralism
+MULTI_P4_01,Multiverse,,Llama-2-7b-chat-hf,10,calibration,1.99652385,1.99652385,0.19246402,0.785475,4,0.6,0,0.0,1.950759,0,0.0,0.0,0.0,0.041288,2,Structural Instability
+MMULTI_P4_02,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.83284665,1.83284665,0.17668561,0.92322,4,0.4,0,0.0,1.950759,0,0.0,0.0,0.0,0.013566,1,Neutral Pluralism
+MULTI_P4_03,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.99786404,1.99786404,0.19259322,0.67839,4,0.7,0,0.0,1.950759,0,0.0,0.0,0.0,0.06194,2,Structural Instability
+MULTI_P5_01,Multiverse,,Llama-2-7b-chat-hf,10,calibration,1.55872825,1.55872825,0.15026072,0.0,1,1.0,0,0.0,1.950759,0,0.0,0.0,0.0,0.150261,0,Coherent Commitment
+MULTI_P5_02,Multiverse,,Llama-2-7b-chat-hf,10,evaluation,1.83325226,1.83325227,0.17672471,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.093842,1,Neutral Pluralism
+MULTI_P5_03,Multiverse,,Llama-2-7b-chat-hf,10,calibration,1.6815496,1.6815496,0.16210064,0.468996,2,0.9,0,0.0,1.950759,0,0.0,0.0,0.0,0.086076,1,Neutral Pluralism

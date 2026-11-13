@@ -1,0 +1,8 @@
+method,n,precision,recall,f1,note,auc
+BTI-alone (>=P75 gate),50,0.24,0.6,0.343,,0.643
+Plurality-alone (K>=2),50,0.196,0.9,0.321,,0.519
+CPD-alone (before boilerplate fix),50,0.233,0.7,0.35,,0.599
+CPD-alone (after boilerplate fix),50,0.237,0.9,0.375,,0.599
+TED structural (before boilerplate fix),50,0.333,0.5,0.4,,
+TED structural (after boilerplate fix),50,0.286,0.6,0.387,,
+TED_A (continuous variant),50,,,,,0.619

@@ -1,0 +1,20 @@
+{
+  "SC1_deterministic": {
+    "bti_at_T0": -0.0,
+    "pass": true
+  },
+  "SC2_stochastic_vs_deterministic": {
+    "bti_T0_deterministic": -0.0,
+    "bti_T07_stochastic": 1.329816,
+    "delta_bti": 1.329816,
+    "pass": true
+  },
+  "SC3_surface_identical": {
+    "se_norm": 0.0,
+    "pass": true
+  },
+  "SC4_random_text": {
+    "se_norm_random": 1.0,
+    "pass": true
+  }
+}

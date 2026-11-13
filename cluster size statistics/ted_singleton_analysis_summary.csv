@@ -1,0 +1,5 @@
+model,n_ted_positive,mean_K,mean_largest,mean_second_largest,mean_n_singletons,mean_singleton_responses,n_with_2plus_supported_clusters,pct_with_2plus_supported_clusters,n_singleton_only,pct_singleton_only
+llama,17,5.764705882352941,12.705882352941176,3.0,3.5294117647058822,3.5294117647058822,14,82.3529411764706,3,17.647058823529413
+mistral,2,6.0,12.5,3.5,4.0,4.0,2,100.0,0,0.0
+qwen3,5,4.0,15.4,2.6,2.4,2.4,3,60.0,2,40.0
+gemma2,4,8.25,11.0,2.0,6.25,6.25,2,50.0,2,50.0

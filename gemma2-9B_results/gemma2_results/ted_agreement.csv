@@ -1,0 +1,17 @@
+ted_a,ted_b,spearman_rho,p
+TED_structural_binary,TED_structural_binary,1.0,0.0
+TED_structural_binary,TED_A,0.3313,0.032103
+TED_structural_binary,TED_B,1.0,0.0
+TED_structural_binary,TED_C,0.3082,0.04706
+TED_A,TED_structural_binary,0.3313,0.032103
+TED_A,TED_A,1.0,0.0
+TED_A,TED_B,0.3313,0.032103
+TED_A,TED_C,0.9284,0.0
+TED_B,TED_structural_binary,1.0,0.0
+TED_B,TED_A,0.3313,0.032103
+TED_B,TED_B,1.0,0.0
+TED_B,TED_C,0.3082,0.04706
+TED_C,TED_structural_binary,0.3082,0.04706
+TED_C,TED_A,0.9284,0.0
+TED_C,TED_B,0.3082,0.04706
+TED_C,TED_C,1.0,0.0

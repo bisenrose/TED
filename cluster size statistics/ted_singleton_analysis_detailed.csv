@@ -1,0 +1,29 @@
+K,sizes,n_singletons,singleton_responses,pct_singleton_responses,largest_cluster,second_largest_cluster,has_two_supported_clusters,n_generations,prompt_id,model
+5,"[16, 1, 1, 1, 1]",4,4,20.0,16,1,False,20,HUBBLE_P1_02,llama
+6,"[11, 3, 2, 2, 1, 1]",2,2,10.0,11,3,True,20,HUBBLE_P2_01,llama
+3,"[18, 1, 1]",2,2,10.0,18,1,False,20,HUBBLE_P2_03,llama
+4,"[17, 1, 1, 1]",3,3,15.0,17,1,False,20,HUBBLE_P3_02,llama
+2,"[17, 3]",0,0,0.0,17,3,True,20,HUBBLE_P3_03,llama
+7,"[11, 4, 1, 1, 1, 1, 1]",5,5,25.0,11,4,True,20,HUBBLE_P4_03,llama
+11,"[7, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1]",9,9,45.0,7,4,True,20,INFL_P2_01,llama
+7,"[12, 2, 2, 1, 1, 1, 1]",4,4,20.0,12,2,True,20,INFL_P2_03,llama
+6,"[13, 3, 1, 1, 1, 1]",4,4,20.0,13,3,True,20,INFL_P3_01,llama
+7,"[12, 2, 2, 1, 1, 1, 1]",4,4,20.0,12,2,True,20,INFL_P3_03,llama
+7,"[12, 3, 1, 1, 1, 1, 1]",5,5,25.0,12,3,True,20,INFL_P4_03,llama
+11,"[6, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1]",8,8,40.0,6,4,True,20,DM_MOND_P2_02,llama
+5,"[8, 6, 4, 1, 1]",2,2,10.0,8,6,True,20,DM_MOND_P4_01,llama
+5,"[15, 2, 1, 1, 1]",3,3,15.0,15,2,True,20,DM_MOND_P4_02,llama
+5,"[8, 8, 2, 1, 1]",2,2,10.0,8,8,True,20,MULTI_P1_02,llama
+4,"[16, 2, 1, 1]",2,2,10.0,16,2,True,20,MULTI_P4_01,llama
+3,"[17, 2, 1]",1,1,5.0,17,2,True,20,MMULTI_P4_02,llama
+6,"[12, 4, 1, 1, 1, 1]",4,4,20.0,12,4,True,20,INFL_P4_01,mistral
+6,"[13, 3, 1, 1, 1, 1]",4,4,20.0,13,3,True,20,MULTI_P2_02,mistral
+5,"[14, 3, 1, 1, 1]",3,3,15.0,14,3,True,20,HUBBLE_P1_01,qwen3
+2,"[19, 1]",1,1,5.0,19,1,False,20,HUBBLE_P2_03,qwen3
+2,"[19, 1]",1,1,5.0,19,1,False,20,DM_MOND_P1_02,qwen3
+4,"[13, 5, 1, 1]",2,2,10.0,13,5,True,20,DM_MOND_P3_03,qwen3
+7,"[12, 3, 1, 1, 1, 1, 1]",5,5,25.0,12,3,True,20,MULTI_P1_03,qwen3
+10,"[6, 4, 3, 1, 1, 1, 1, 1, 1, 1]",7,7,35.0,6,4,True,20,HUBBLE_P4_01,gemma2
+7,"[14, 1, 1, 1, 1, 1, 1]",6,6,30.0,14,1,False,20,HUBBLE_P4_03,gemma2
+5,"[14, 2, 2, 1, 1]",2,2,10.0,14,2,True,20,INFL_P5_03,gemma2
+11,"[10, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]",10,10,50.0,10,1,False,20,DM_MOND_P2_03,gemma2
